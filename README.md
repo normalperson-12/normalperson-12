@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**normalperson-12/normalperson-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# About me
 
-Here are some ideas to get you started:
+Hey! I'm a Linux enthusiast with an interest in programming I mainly work with Rust and with basic knowledge of C and C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies & Languages
+
+- Rust
+- Python
+- C
+- C++
+
+## Currently learning
+
+- Learning more about C and C++
+

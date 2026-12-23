@@ -5,10 +5,9 @@ Hey, I'm a Linux enthusiast with an interest in programming I mainly work with R
 
 ## Languages That I know
 
-- Rust
-- Python
-- C
-  
+
+  C C++ Python Rust PyTorch
+
 ## Currently learning
 
 - Learning more about C++
